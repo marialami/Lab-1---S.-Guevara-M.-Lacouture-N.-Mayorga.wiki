@@ -1,0 +1,1 @@
+En esta wiki podrán encontrar la solución al reto de "¿Cómo permitir que Pepito Pérez pueda navegar por la página Web Cisco. com, dentro del Campus desde su computador personal, utilizando una red y comunicación de datos?"
